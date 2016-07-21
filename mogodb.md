@@ -16,3 +16,11 @@ MongoDB的单个实例可以容纳多个独立的数据库，每一个都有自�
 
 
 use 命令 切换
+
+
+
+如何选用集合类？
+要求线程安全，使用Vector、Hashtable
+不要求线程安全，使用ArrayList,LinkedList,HashMap
+要求key和value键值，则使用HashMap,Hashtable
+数据量很大，又要线程安全，则使用Vector
